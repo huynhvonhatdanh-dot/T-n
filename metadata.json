@@ -1,0 +1,6 @@
+{
+  "name": "Phòng Thi Trắc Nghiệm Lịch Sử 10 - Ôn Tập KTTX Lần 2",
+  "description": "Phòng thi thử trực tuyến Lịch sử 10 ôn tập KTTX lần 2 gồm Bài 5 (Văn minh Hy Lạp – La Mã cổ đại) và Bài 6 (Các cuộc cách mạng công nghiệp thời cận đại).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
